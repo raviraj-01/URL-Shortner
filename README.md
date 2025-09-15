@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+## 🚀 URL Shortener
 
-## Getting Started
+A simple and efficient URL Shortener web app that converts long URLs into short, shareable links. Built with a full stack approach, it includes unique short code generation, database storage, and redirection logic.
 
-First, run the development server:
+## ✨ Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Shorten any long URL into a unique, compact link
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Redirect to original URL when accessing the short link
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Clean and responsive UI
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Error handling for invalid URLs
 
-## Learn More
+## 🛠 Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+Frontend: Next.js
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Backend: Node.js
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Database: MongoDB (with Mongoose)
 
-## Deploy on Vercel
+Deployment: Vercel 
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📂 Project Structure
+/client   → frontend code (Next.js)
+/server   → backend code (Node.js)
+/db       → database models & config
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚀 Getting Started
+
+Clone the repo:
+
+git clone https://github.com/your-username/url-shortener.git
+
+Install dependencies:
+
+cd client && npm install  
+cd ../server && npm install  
+
+
+Create a .env file in /server with your MongoDB connection string.
+
+cd server && npm start  
+cd client && npm start  
+
+
+Open your browser at http://localhost:3000
+
+🔗 Live Demo

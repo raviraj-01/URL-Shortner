@@ -2,6 +2,9 @@
 
 A simple and efficient URL Shortener web app that converts long URLs into short, shareable links. Built with a full stack approach, it includes unique short code generation, database storage, and redirection logic.
 
+## 🔗 Live Demo
+[Click here to view my site](https://url-shortner-by-rr.vercel.app/).
+
 ## ✨ Features
 
 Shorten any long URL into a unique, compact link
@@ -46,5 +49,3 @@ cd client && npm start
 
 
 Open your browser at http://localhost:3000
-
-🔗 Live Demo

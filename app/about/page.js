@@ -10,14 +10,15 @@ const AboutPage = () => {
         <p>
           Welcome to URL-Shortener, your simple and privacy-focused solution for
           creating clean and manageable links. We believe that shortening a URL
-          shouldn't be complicated or require you to give up your personal data.
+          shouldn&apos;t be complicated or require you to give up your personal
+          data.
         </p>
         <p>
           Our mission is to provide a straightforward and efficient tool that
-          just works. Unlike many other services, we don't track your clicks,
-          sell your data, or force you to sign up. We created this service
-          because we saw a need for a URL shortener that respects your privacy
-          and gets the job done without any fuss.
+          just works. Unlike many other services, we don&apos;t track your
+          clicks, sell your data, or force you to sign up. We created this
+          service because we saw a need for a URL shortener that respects your
+          privacy and gets the job done without any fuss.
         </p>
         <h2 className="text-2xl font-bold text-purple-700 pt-4">
           Why Choose Us?
@@ -28,8 +29,8 @@ const AboutPage = () => {
             clean and intuitive interface.
           </li>
           <li>
-            <strong>Privacy First:</strong> We don't require logins and we don't
-            track your links. Your data is yours.
+            <strong>Privacy First:</strong> We don&apos;t require logins and we
+            don&apos;t track your links. Your data is yours.
           </li>
           <li>
             <strong>Customizable:</strong> Choose your own preferred short link
@@ -49,4 +50,3 @@ const AboutPage = () => {
 };
 
 export default AboutPage;
-
